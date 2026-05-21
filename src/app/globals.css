@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream-bg: #FBF6EC;
+  --cream-warm: #F7F0E2;
+  --forest: #0F3D2E;
+  --forest-dark: #0A2E22;
+  --accent: #D97A2C;
+  --gold: #C99A56;
+  --ink: #1A1F1B;
+  --ink-soft: #3D4842;
+  --ink-muted: #6B7670;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--cream-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--cream-bg);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream-warm);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--forest);
+  border-radius: 10px;
+  border: 2px solid var(--cream-warm);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--forest-dark);
+}
+
+/* Display heading utility */
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.italic-display {
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Bold first line of the hero headline */
+.display-bold {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Eyebrow text style (orange uppercase) */
+.eyebrow {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* Decorative divider */
+.divider-leaf {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #6B8E76;
+}
+.divider-leaf::before,
+.divider-leaf::after {
+  content: '';
+  width: 36px;
+  height: 1px;
+  background: #6B8E76;
+  opacity: 0.6;
+}
+
+/* Subtle paper noise overlay */
+.noise-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('/assets/textures/noise.png');
+  background-size: 200px 200px;
+  opacity: 0.04;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+
+/* Smooth fade-in for sections (kept subtle, since Framer handles most motion) */
+@keyframes section-fade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-fade {
+  animation: section-fade 0.8s ease-out both;
+}
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* No-select on hero canvas to keep interaction clean */
+.hero-canvas {
+  touch-action: none;
+}

@@ -1,0 +1,32 @@
+<svg width="320" height="92" viewBox="0 0 320 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="92" fill="transparent"/>
+
+  <g transform="translate(8,8)">
+    <text x="0" y="42"
+      font-family="Cormorant Garamond, serif"
+      font-size="44"
+      font-weight="600"
+      letter-spacing="-1"
+      fill="#F7F3ED">
+      TruPlate
+    </text>
+
+    <g transform="translate(208,6)">
+      <circle cx="18" cy="18" r="15" stroke="#D8A24A" stroke-width="4" fill="none"/>
+      <path d="M12 20C16 12 24 10 29 11C26 18 20 24 12 20Z" fill="#A7C89A"/>
+      <path d="M18 17C20 18 22 20 23 23" stroke="#D8A24A" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <line x1="18" y1="60" x2="92" y2="60" stroke="#D8A24A" stroke-width="1.5" opacity="0.8"/>
+    <line x1="160" y1="60" x2="234" y2="60" stroke="#D8A24A" stroke-width="1.5" opacity="0.8"/>
+
+    <text x="103" y="68"
+      font-family="Inter, sans-serif"
+      font-size="16"
+      font-weight="600"
+      letter-spacing="6"
+      fill="#D8A24A">
+      FOODS
+    </text>
+  </g>
+</svg>
